@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Ad Click Prediction</h2>
+
+    <form action="/predict" method="post">
+        Enter age: <input type="text" name="age">
+        <br/><br/>
+        <input type="submit" value="Predict">
+    </form>
+
+    <h3>Data Visualization</h3>
+    <img src="{{ url_for('static', filename='chart.png') }}" width="400">
+    
+</body>
+</html>
